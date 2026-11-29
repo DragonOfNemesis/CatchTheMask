@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Owl
+  m_Controller: {fileID: 9100000, guid: fc4b4db4e6daf4e45b44b007e1bd04c7, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 2733273052564689480, guid: 87955361318594545b3e191bdc036e8d, type: 3}
+    m_OverrideClip: {fileID: 3239032882259782932, guid: 56baf84995c90a64fac8306f5595174f, type: 3}
+  - m_OriginalClip: {fileID: -5010323547263937202, guid: 87955361318594545b3e191bdc036e8d, type: 3}
+    m_OverrideClip: {fileID: 3660861718873808052, guid: 56baf84995c90a64fac8306f5595174f, type: 3}
+  - m_OriginalClip: {fileID: 3233123306101613468, guid: 87955361318594545b3e191bdc036e8d, type: 3}
+    m_OverrideClip: {fileID: -4266976529806668501, guid: 56baf84995c90a64fac8306f5595174f, type: 3}

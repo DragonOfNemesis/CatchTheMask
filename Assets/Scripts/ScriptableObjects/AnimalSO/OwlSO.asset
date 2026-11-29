@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45697dd2ba5a6d9448407957ad6cdb01, type: 3}
+  m_Name: OwlSO
+  m_EditorClassIdentifier: Assembly-CSharp::OwlSO
+  Prefab: {fileID: 2855753926519085373, guid: b03117846942a0b42a5eb83f339418a7, type: 3}
